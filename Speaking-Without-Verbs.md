@@ -41,7 +41,32 @@ It is quite natural for speaker of any natural language to speak of running to a
 
 Now what if wished want to add an additional clause. Perhaps the run is for a charity and we wished to describe the purpose of the run in our statement. No argument is provided for this in bajykla. Is there yet another word we can use? Not that I am aware, but we could of course make a new word. Yet, if we continued on in this technique for every conceivable facet of predication we would eventually end up with a dictionary that makes the Oxford Unabridged look rather quaint. An alternate approach would be to overload one word with every conceivable argument. But bajykla already has six arguments, one more than is allowed for any root word. Trying to remember five arguments on the bases of order is difficult enough -- argument four and five often are confused. Defining words with dozens of arguments is simply impractical, not to mention grammatically awkward.
 
-To compensate for this, Lojban provides Modal Tags.
+To compensate for this, Lojban provides Modal Tags...
+
+Is there a way to salvage the predicate system without resorting to modal tags? To do this would require a sophisticated predicate conjunction system that allow a speaker to combined predicates on the fly.
+
+Consider barja and klama agian. A word designer took the time to marry them together in an orderly fashion and struct the compound term barykla. How could a normal speaker perform this task on they fly? 
+
+Clearly the naive approach is just to combine the words and make the arguments in order.
+
+    klama-barja - x1 goes to x2 from x3 via x4 using means x5,
+                  x6 runs on x7 using limbs x8 with gait x9.
+
+The issue of an exorbitant number of argument aside, it becomes immediately evident that positions x1 and x6 refer to the same role. This role, of the subject or actor, is very common. So we might assume the first arguments will always merge. However, this will not work in every case. Some predicate do not describe actions. Other may be organized in a passive tense. Moreover, arguments x4 and x7, as well as x5 and x8, might also refer to the same roles. We might be able to correct the issue by giving each argument of a predicate a *type*. When merging two predicates, if two types are the same than they are taken to be the same argument. This seems like a very good idea! But not coincidentally, this just leads us back to case tags. Argument types are essentially the same concept as case tags. And the same difficulties of assigning them in a consistent and universal fashion plague this approach. It could be done, of course, but then we may just as well use case tags.
+
+Another approach is just to ignore the overlap of arguments and let the listener make that necessary assumptions. Thus if the speaker fills place x1 or x6, the meaning is the same. If they fill both x1 and x6 then it must be assumed they describe the same entity in two different ways, otherwise the statement is simply non-nonsensical. In the case of "using", if both are given, it is easy enough to assume two complementing means (e.g. legs and shoes). In other words, meaning of the combination is partly left to interpretation and context.
+
+Is there a way the would avoid case tags and yet allow the speaker to be more precise? There is. But it might not be usable in practice. Instead of just combining the terms as we have with a metaphorical dash, we might combine them with a conjunction that literally describes the merger. For instance, we say `klama sa'a barja` where "sa'a" instructs the listener to merge the first arguments of the words.
+
+    klama xa'a barja - x1 goes/runs to x2 from x3 via x4 using means x5
+                       on x7 using limbs x8 with gait x9.
+
+Much better, but it is easy to see how difficult this could prove to implement. What happens when the speaker tries to merge two arguments that aren't exactly the same, or worse, not at all the same? Perhaps we can limit the merger to eliminations, rather than mergers.
+
+    klama xa barja - x1 goes/runs to x2 from x3 via x4 using means x5
+                     on x7 using limbs x8 with gait x9.
+
+Here `xa` simply removes the first argument of the second word. This pushes us back into the territory of interpretation a bit. The listener must infer from this elimination that the first argument of the first predicate is taking over the combined role of runner and goer. But that is a rather easy interpretation to make. In effect, we are leaving it to the speaker and listener to infer argument types from the meanings of the predicates and mutually interpret the conjunction without being overly obtuse, nor over type-strict.
 
 
 ### Down with the Modal Tags
