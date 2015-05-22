@@ -1,6 +1,6 @@
 # Morphology
 
-Three options for morphology are presently be considered.
+These are the options for morphology presently being considered.
 
 ## Option 1
 
@@ -68,7 +68,30 @@ Again not sure if a vowel should exist for metaphorical compounds and/or possess
 Not sure about the division between sentences. Certainly a full stop is in order, and a grammatical structure word seems like a reasonable usage here as well. Still it seems like there should still be some common phonetic.
 
 
-# Option 3
+## Option 3
+
+Okay, this when really goes all out. We need vowels for everything but the sentence division. But then we need a matrix of vowels to create very specific relations between words.
+
+        x1  x2  x3
+    y1   a   e   o
+    y2  aa  ee  oo
+    y3  ai  ei  oi
+
+This would limit us to three arguments per predicate. That's a bit rough.
+
+    jbemm
+    mother's job
+
+    rdatlv
+    red television
+
+    kmoomm
+    leaver of what the job was for
+
+Basically this option is shoving the the grammar directly into the word morphology.
+
+
+## Option 4
 
 This is a more traditional approach of monosyllabic words either in `CVC` form or `CV` form or some mixture.
 
