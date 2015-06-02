@@ -16,7 +16,7 @@ Big problem is how to create gestalt terms without ambiguity. For example "love 
 
 ## Option 2 - Binary Predicates
 
-**Interesting, but I don't want to use this for fulang**
+**Interesting, but I don't think I want to use this for fulang**
 
   X origin Y destination Z method
 
