@@ -28,9 +28,15 @@ To *nominalize* a predicate this approach requires the use of *macros*. Macors a
 
 Other such macros could be used to indicate variations on the predicate, such a `nature of`, `concept of`, `state of being of`, etc.
 
+A slightly different way to approach this is to use special *focal* arguments.
+
+    fo zo luv - lover
+
+In this example, `fo` is the pseudo-word drawing the focus, and `zo` is simply left "open".
+
 ### Compounding
 
-To create a compound word, a macro is needed to tie two words together. The macro is required because without it the words would be interpreted as predications.
+To create a compound word, a macro is needed to tie two words together. The macro is required because without it the words would be interpreted as part of a predication.
 
     mal poc luv
     love potion
@@ -56,10 +62,16 @@ Other high-level activation words could have variant meaning. For example, to sa
 Tense and aspect might be incorporated into these for actions, to keep the syllable count down some.
 
     he she luv had
+    he she luv can
 
 ### Nominalization
 
 Nothing special has to be done to nominalize a word. All words are already nominalized. High-level words would exist to create abstractions, such as "nature of", etc.
+
+To nominalize a predicate slot four higher-level words can target them.
+
+    luv fa    lover
+    luv fe    beloved
 
 ### Compounding 
 
@@ -72,37 +84,17 @@ All the same ideas apply here are did in option one.
 
 ## Option 3
 
-This is the most unique of the three options given so far. It requires that every word have three forms: an nominal form, a compound form and a predicate form. This could work by limiting the vowels to `a`, `e` and `o`, the other forms would then be variations on these vowels.
+The third option is to take either of the prior tow an inflect the words for any or all the different requirements. For example, compounding could be done without a macro or higher-level predicate by inflecting the secondary word.
 
-    nominal  predicate  compound
-    lov      luv        loiv
-    man      maun       main
-
-### Predication
-
-Predication is as simple as using the predicate form.
-
-    he she luv
-
-### Nominalization
-
-Just use the nominal form.
-
-### Compounding
-
-The secondary word(s) use the compounding form.
-
-    lov poic
+    poc luiv
     love potion
-
-
 
 
 ## Option 4 
 
 **Interesting, but I'm not sure I want to use this for fulang**
 
-This option simplifies the grammar to only binary predicates, so every other word is a nominal form and the other words are these binary predicates the specify the relation to prior.
+This option simplifies the grammar to only binary predicates, so every other word is a nominal form and the other words are these binary predicates that specify the relation to prior.
 
   X origin Y destination Z method
 
