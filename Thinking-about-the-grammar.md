@@ -41,7 +41,11 @@ To create a compound word, a macro is needed to tie two words together. The macr
     mal poc luv
     love potion
 
-Different macros can be used to tie the arguments of the words together in specific ways, or to specify that it is *complex*, meaning the tie between them is not direct (e.g. `mal`). Likewise there can be a macro to indicate that the word is metaphoric, meaning the secondary word conveys a non-literal meaning (e.g. a "bucket list" has nothing to with actual buckets).
+Different macros can be used to tie the arguments of the words together in specific ways, or to specify that it is *complex*, meaning the tie between them is not direct (e.g. `mal`). Likewise there can be a macro to indicate that the word is metaphoric, meaning the secondary word conveys a non-literal meaning (e.g. a "bucket list" has nothing to with actual buckets). These might also be used as determiners.
+
+On the other hand, perhaps if all words were typically predicates. For example is `poc` meant `potion for X`. Then compounds might be required to make sense?
+
+    zo zo luv poc
 
 
 ## Option 2
